@@ -1,0 +1,3 @@
+([('Konwerter',
+   '/Users/marcinkapusta/Documents/py/dist/Konwerter',
+   'EXECUTABLE')],)

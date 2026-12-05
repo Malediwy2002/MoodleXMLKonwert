@@ -1,0 +1,1 @@
+([('main', '/Users/marcinkapusta/Documents/py/dist/main', 'EXECUTABLE')],)

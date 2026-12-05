@@ -1,0 +1,2 @@
+tym towrzysz tą pakilacje MacOS
+python3 -m PyInstaller --noconsole -n Konvert -i app_icon.icns --add-data "icon:icon" --add-data "img:img" main.py
